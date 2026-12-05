@@ -29,4 +29,4 @@ The server listens on the `PORT` environment variable, or 3000 by default. Media
 
 ## Author
 
-Built by [Aqeel Ahmad](https://github.com/aqeelkhokhar), Senior Mobile Engineer. I build real time features such as chat, calls and live updates for mobile apps. Portfolio https://aqeel-ahmad-portfolio.vercel.app/
+Built by [Aqeel Ahmad](https://github.com/aqeelkhokhar), Senior Mobile Engineer. I build real time features such as chat, calls and live updates for mobile apps. Portfolio https://aqeelahmad.dev/
